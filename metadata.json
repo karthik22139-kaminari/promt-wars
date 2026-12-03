@@ -1,0 +1,6 @@
+{
+  "name": "Pathfinder — AI-Powered Career OS",
+  "description": "From career confusion to career clarity. A personal AI career companion guiding students from stream discovery and skill building to projects, hackathons, internships, and jobs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
